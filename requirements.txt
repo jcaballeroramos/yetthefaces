@@ -1,0 +1,23 @@
+# Yet The Faces - Dependencies
+# Python 3.10-3.12 required (NOT 3.13+ -- TensorFlow/MediaPipe incompatible)
+
+# Core
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0
+pillow>=10.0.0
+gradio>=4.0.0
+
+# Detectors
+insightface>=0.7.3
+onnxruntime>=1.16.0
+mediapipe==0.10.14
+facenet-pytorch>=2.5.3
+ultralytics>=8.0.0
+
+# Recognizers
+deepface>=0.0.79
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Optional - only needed for RetinaFace detector (slow, ~10s/image)
+# pip install retina-face tensorflow>=2.13.0

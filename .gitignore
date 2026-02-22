@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Model weights (downloaded at runtime or too large for git)
+*.pt
+*.onnx
+*.tflite
+*.pth
+*.pb
+*.h5
+
+# Datasets
+db/
+
+# Test images (personal photos)
+faces/
+
+# Test output
+resultados/
+
+# Development test files
+test_*.py
+
+# Separate project
+deep_privacy2/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / tools
+.vscode/
+.idea/
+.claude/
+*.swp
+
+# Environment
+.env
+*.log
+
+# Old docs (replaced by README.md)
+yetthefaces.txt
+INIT.md
+requirements_face.txt
